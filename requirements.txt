@@ -1,0 +1,7 @@
+pandas
+fastapi
+uvicorn
+python-dotenv
+google-genai
+mcp<2
+requests
